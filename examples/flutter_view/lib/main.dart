@@ -3,6 +3,7 @@
 // found in the LICENSE file.
 
 import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
@@ -64,6 +65,17 @@ class _MyHomePageState extends State<MyHomePage> {
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
+          Container(
+            height: 200,
+            decoration: BoxDecoration(
+              border: Border.all(color: Colors.blue),
+              image: DecorationImage(
+                image: NetworkImage("https://seopic.699pic.com/photo/50053/2696.jpg_wh1200.jpg"),
+                placeholder: AssetImage("assets/flutter-mark-square-64.png"),
+                fit: BoxFit.fill,
+              ),
+            ),
+          ),
           Expanded(
             child: Center(
               child: Text(
